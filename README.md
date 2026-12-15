@@ -83,9 +83,9 @@ npm run types:check && npm run check
 
 | Project | What it is |
 |---|---|
-| `stockroom` (this repo) | Monolith: Rust and React in one repo, joined by Inertia |
-| `stockroom-api` | Backend only: a Rust JSON API |
-| `stockroom-web` | Frontend only: a React single-page app |
+| [`stockroom`](https://github.com/tttaufiqqq/stockroom-monolith) (this repo) | Monolith: Rust and React in one repo, joined by Inertia |
+| [`stockroom-api`](https://github.com/tttaufiqqq/stockroom-api) | Backend only: a Rust JSON API |
+| [`stockroom-web`](https://github.com/tttaufiqqq/stockroom-frontend) | Frontend only: a React single-page app |
 
 How they fit together: [docs/the-three-repos.md](docs/the-three-repos.md).
 
